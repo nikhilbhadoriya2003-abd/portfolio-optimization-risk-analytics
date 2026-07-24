@@ -1,4 +1,4 @@
-# 📈 Portfolio Analytics & Risk Intelligence Platform
+# 📈 # 📈 Portfolio Optimization & Risk Analytics using Modern Portfolio Theory
 
 ## Overview
 
