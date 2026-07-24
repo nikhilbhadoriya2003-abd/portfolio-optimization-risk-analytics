@@ -1,4 +1,4 @@
-# 📈 # 📈 Portfolio Optimization & Risk Analytics using Modern Portfolio Theory
+# 📈 Portfolio Optimization & Risk Analytics using Modern Portfolio Theory
 
 ## Overview
 
