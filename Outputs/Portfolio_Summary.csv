@@ -1,0 +1,13 @@
+Metric,Value
+Annual Return,0.206
+Annual Volatility,0.138
+Sharpe Ratio,1.498
+Sortino Ratio,1.582
+Beta,0.628
+Alpha,"Ticker
+^GSPC    0.123
+dtype: float64"
+Treynor Ratio,0.249
+Maximum Drawdown,-0.18
+95% VaR,-0.013
+95% CVaR,-0.019
